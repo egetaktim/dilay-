@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dilay</title>
+<meta name="claude:search" content="Kişisel bir doğum günü kutlama sayfası. Büyük bir isim, mumlu bir pasta çizimi, dokununca üflenen mumlar ve konfeti, kısa bir kutlama mesajı ve fotoğraf ile video galerisi içerir. Koyu gül rengi zemin üzerinde altın ve pembe tonlarda, balonlu bir doğum günü kartı gibi görünür.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#4a0f24;--deep:#2e0816;--rose:#ff8fab;--gold:#ffc857;--ink:#fff4f0;--soft:#f6cfd8}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Fraunces,Georgia,serif;line-height:1.05;margin:0}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:48px 20px 32px;position:relative;overflow:hidden;background:radial-gradient(120% 80% at 50% 0%,#7a1a3c 0%,var(--bg) 55%,var(--deep) 100%)}
+.hero h1{font-size:clamp(72px,22vw,180px);font-weight:800;color:var(--gold);letter-spacing:-.02em;text-shadow:0 6px 40px rgba(255,200,87,.35)}
+.hero p.top{margin:0 0 6px;font-weight:700;color:var(--rose);font-size:clamp(17px,4.5vw,22px)}
+.cake{width:min(300px,78vw);margin:18px auto 6px;display:block;cursor:pointer}
+.hint{font-size:15px;color:var(--soft);margin:4px 0 0}
+.flame{transform-origin:50% 100%;animation:fl .9s ease-in-out infinite alternate}
+.flame:nth-of-type(2){animation-delay:.3s}.flame:nth-of-type(3){animation-delay:.6s}
+@keyframes fl{from{transform:scale(1,1) rotate(-3deg)}to{transform:scale(.88,1.08) rotate(3deg)}}
+.out .flame{opacity:0;transition:opacity .4s}
+.balloon{position:absolute;bottom:-160px;animation:up 14s linear infinite;opacity:.9}
+@keyframes up{to{transform:translateY(-130vh) rotate(8deg)}}
+.song{margin-top:26px}
+.song p{margin:0 0 12px;font-size:16px;color:var(--soft)}
+.song b{color:var(--ink)}
+.song a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;margin:4px;border-radius:999px;background:var(--rose);color:#3a0a1c;font-weight:700;text-decoration:none}
+.song a+a{background:none;border:2px solid var(--rose);color:var(--rose)}
+</style>
+<header class="hero">
+  <svg class="balloon" style="left:6%;animation-delay:0s" width="60" height="140" viewBox="0 0 60 140"><ellipse cx="30" cy="34" rx="26" ry="32" fill="#ff8fab"/><path d="M30 66 l-4 6h8z" fill="#ff8fab"/><path d="M30 72 q8 20 -4 40 t4 28" stroke="#f6cfd8" fill="none"/></svg>
+  <svg class="balloon" style="left:82%;animation-delay:4s" width="54" height="130" viewBox="0 0 60 140"><ellipse cx="30" cy="34" rx="26" ry="32" fill="#ffc857"/><path d="M30 66 l-4 6h8z" fill="#ffc857"/><path d="M30 72 q8 20 -4 40 t4 28" stroke="#f6cfd8" fill="none"/></svg>
+  <svg class="balloon" style="left:62%;animation-delay:8s" width="44" height="110" viewBox="0 0 60 140"><ellipse cx="30" cy="34" rx="26" ry="32" fill="#fff4f0"/><path d="M30 66 l-4 6h8z" fill="#fff4f0"/><path d="M30 72 q8 20 -4 40 t4 28" stroke="#f6cfd8" fill="none"/></svg>
+  <div>
+    <p class="top">İyi ki doğdun</p>
+    <h1>Dilay</h1>
+    <svg class="cake" id="cake" viewBox="0 0 300 230" role="button" tabindex="0" aria-label="Mumları üfle">
+      <ellipse cx="150" cy="212" rx="130" ry="14" fill="#2e0816" opacity=".6"/>
+      <rect x="40" y="130" width="220" height="78" rx="14" fill="#ff8fab"/>
+      <path d="M40 150 q27 22 55 0 t55 0 t55 0 t55 0" fill="none" stroke="#fff4f0" stroke-width="10" stroke-linecap="round"/>
+      <rect x="70" y="80" width="160" height="58" rx="12" fill="#fff4f0"/>
+      <path d="M70 98 q20 16 40 0 t40 0 t40 0 t40 0" fill="none" stroke="#ffc857" stroke-width="8" stroke-linecap="round"/>
+      <g fill="#ffc857"><circle cx="90" cy="178" r="5"/><circle cx="150" cy="186" r="5"/><circle cx="210" cy="178" r="5"/></g>
+      <rect x="105" y="44" width="10" height="38" rx="4" fill="#ffc857"/>
+      <rect x="145" y="38" width="10" height="44" rx="4" fill="#ff8fab"/>
+      <rect x="185" y="44" width="10" height="38" rx="4" fill="#ffc857"/>
+      <path class="flame" d="M110 42 q-9 -12 0 -26 q9 14 0 26z" fill="#ffb627"/>
+      <path class="flame" d="M150 36 q-9 -12 0 -26 q9 14 0 26z" fill="#ffb627"/>
+      <path class="flame" d="M190 42 q-9 -12 0 -26 q9 14 0 26z" fill="#ffb627"/>
+    </svg>
+    <p class="hint" id="hint">Dilek tut, sonra pastaya dokun ve mumları üfle</p>
+    <div class="song">
+      <p>Bu gecenin şarkısı: <b>Motive – Letty &amp; Dom Freestyle</b></p>
+      <a href="https://open.spotify.com/search/Motive%20Letty%20Dom%20freestyle">▶ Spotify'da çal</a>
+      <a href="https://www.youtube.com/results?search_query=Motive+Letty+%26+Dom+Freestyle">▶ YouTube'da çal</a>
+    </div>
+  </div>
+</header>
+
+<style>
+.msg{background:var(--gold);color:#3a0a1c;padding:64px 20px}
+.msg div{max-width:640px;margin:0 auto}
+.msg h2{font-size:clamp(32px,8vw,48px);margin-bottom:18px}
+.msg p{font-size:clamp(19px,4.6vw,23px);line-height:1.55;margin:0 0 16px;font-weight:600}
+.msg .sign{font-family:Fraunces,Georgia,serif;font-size:24px;font-weight:800;margin-top:24px}
+</style>
+<section class="msg">
+  <div>
+    <h2>Doğum günün kutlu olsun canım</h2>
+    <p>Dilay, sen müthiş bir insansın. İyi ki varsın, iyi ki seni tanıyorum.</p>
+    <p>Önünde huzurlu, mutlu ve tam gönlünce geçecek nice yıllar var. Buna gerçekten inanıyorum.</p>
+    <p class="sign">Ege</p>
+  </div>
+</section>
+
+<style>
+.gal{padding:64px 0 72px;background:var(--deep)}
+.gal h2{font-size:clamp(32px,8vw,48px);color:var(--rose);text-align:center;margin:0 20px 28px}
+.strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 20px 20px}
+.strip figure{flex:0 0 min(78vw,340px);margin:0;scroll-snap-align:center;aspect-ratio:4/5;border-radius:18px;background:#5c1530;border:3px solid var(--gold);display:grid;place-items:center;overflow:hidden;transform:rotate(var(--r))}
+.strip img,.strip video{width:100%;height:100%;object-fit:cover;display:block}
+.strip figure span{color:var(--soft);font-size:15px;padding:20px;text-align:center}
+.nav{display:flex;justify-content:center;gap:12px}
+.nav button{width:48px;height:48px;border-radius:50%;border:2px solid var(--gold);background:none;color:var(--gold);font-size:22px}
+.foot{text-align:center;padding:28px 20px 40px;background:var(--deep);color:var(--soft);font-size:15px}
+</style>
+<section class="gal">
+  <h2>Birlikte anılar</h2>
+  <div class="strip" id="strip">
+    <figure style="--r:-2deg"><img src="p4.jpg" alt="Dilay, Galata Kulesi önünde" loading="lazy"></figure>
+    <figure style="--r:1.5deg"><img src="p3.jpg" alt="Dilay, akşam yemeğinde" loading="lazy"></figure>
+    <figure style="--r:-1deg"><img src="p2.jpg" alt="Dilay, asansör aynasında" loading="lazy"></figure>
+    <figure style="--r:2deg"><img src="p1.jpg" alt="Ege ve Dilay" loading="lazy" style="object-position:70% 30%"></figure>
+    <figure style="--r:-1.5deg"><img src="p5.jpg" alt="Ege ve Dilay, maskeli selfie" loading="lazy"></figure>
+    <figure style="--r:1deg"><video src="video.mp4" poster="poster.jpg" controls playsinline loop preload="metadata"></video></figure>
+  </div>
+  <div class="nav"><button id="prev" aria-label="Önceki">‹</button><button id="next" aria-label="Sonraki">›</button></div>
+</section>
+<p class="foot">İyi ki doğdun Dilay</p>
+
+<canvas id="cf" style="position:fixed;inset:0;pointer-events:none;width:100%;height:100%"></canvas>
+<script>
+{
+const cake=document.getElementById('cake'),hint=document.getElementById('hint'),cv=document.getElementById('cf'),ctx=cv.getContext('2d');
+let parts=[],run=false;
+const cols=['#ffc857','#ff8fab','#fff4f0','#ff5d8f'];
+function size(){cv.width=innerWidth*devicePixelRatio;cv.height=innerHeight*devicePixelRatio}
+size();addEventListener('resize',size);
+function boom(){
+  for(let i=0;i<160;i++)parts.push({x:cv.width/2,y:cv.height*.45,vx:(Math.random()-.5)*22,vy:-Math.random()*22-6,s:(Math.random()*6+4)*devicePixelRatio,c:cols[i%4],r:Math.random()*6,life:0});
+  if(!run){run=true;tick()}
+}
+function tick(){
+  ctx.clearRect(0,0,cv.width,cv.height);
+  parts=parts.filter(p=>p.life<160);
+  for(const p of parts){p.vy+=.5;p.vx*=.99;p.x+=p.vx;p.y+=p.vy;p.r+=.1;p.life++;ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.r);ctx.fillStyle=p.c;ctx.fillRect(-p.s/2,-p.s/4,p.s,p.s/2);ctx.restore()}
+  if(parts.length)requestAnimationFrame(tick);else run=false;
+}
+function blow(){
+  if(cake.classList.toggle('out')){hint.textContent='Dileğin kabul olsun! Tekrar yakmak için dokun';if(!matchMedia('(prefers-reduced-motion:reduce)').matches)boom()}
+  else hint.textContent='Dilek tut, sonra pastaya dokun ve mumları üfle';
+}
+cake.addEventListener('click',blow);
+cake.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();blow()}});
+const strip=document.getElementById('strip');
+const step=d=>strip.scrollBy({left:d*strip.firstElementChild.offsetWidth,behavior:'smooth'});
+document.getElementById('prev').onclick=()=>step(-1);
+document.getElementById('next').onclick=()=>step(1);
+}
+</script>
+</body>
+</html>
